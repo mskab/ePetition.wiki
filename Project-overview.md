@@ -4,7 +4,7 @@ This project has three main roles:
 * Admin
 
 ## Guest
-Non-registered user can view all petitions, but cannot post or subscribe to their own petitions without logging in. Also, non-registered user can view petitions, search or sort them, and filter petitions by specific values.
+A non-registered user can view all petitions, but cannot post his own petition or subscribe to other petitions without logging in. In addition, a non-registered user can view petitions, search or sort them, and filter petitions by certain values.
 
 ## Owner account
 The owner of the account is an ordinary registered user. He can manage his own profile, create petitions to allow other users of the system to sign them, and also sign petitions of other users. Also, the account owner can view petitions, search or sort them, and filter petitions by specific values. Additionally, this type of user also has the opportunity to leave complaints about the content of petitions. Furthermore, the account owner can update the status (victory or closed) of their petition. When creating a petition, the registered users can add to the petition a **decision maker** from the list. However, if a decision maker has not been found, the owner account can add it himself, and in the future, it will be verified by the administrator.
